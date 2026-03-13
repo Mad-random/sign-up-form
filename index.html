@@ -8,11 +8,11 @@
   </head>
   <body>
     <div class="image-container">
-      <div class="brand">
-        <div class="brand-logo-wrapper">
+      <div class="banner">
+        <div class="banner-logo">
           <img src="assets/images/odin-lined.png" alt="odin logo" />
         </div>
-        <p class="brand-title">ODIN</p>
+        <p class="banner-title">ODIN</p>
       </div>
       <p class="image-credits">
         Photo By
@@ -22,7 +22,7 @@
     </div>
     <div class="sign-up">
       <div>
-        <div class="sign-up-desc">
+        <div class="sign-up-description">
           <h2>
             This is not a real online service! You know you need something like
             this in your life to help you realize your deepest dreams. Sign up
@@ -41,6 +41,8 @@
                   id="first-name"
                   name="first-name"
                   maxlength="35"
+                  pattern=".*\S.*"
+                  required
                 />
               </div>
               <div class="form-input">
@@ -50,6 +52,8 @@
                   id="last-name"
                   name="last-name"
                   maxlength="35"
+                  pattern=".*\S.*"
+                  required
                 />
               </div>
             </div>
@@ -57,7 +61,13 @@
             <div class="input-row">
               <div class="form-input">
                 <label for="email">EMAIL</label>
-                <input type="email" id="email" name="email" maxlength="100" />
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  maxlength="100"
+                  required
+                />
               </div>
               <div class="form-input">
                 <label for="phone-number">PHONE NUMBER</label>
@@ -66,6 +76,7 @@
                   id="phone-number"
                   name="phone-number"
                   maxlength="15"
+                  required
                 />
               </div>
             </div>
@@ -80,6 +91,7 @@
                   pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^a-zA-Z\d]).{8,}"
                   minlength="8"
                   maxlength="32"
+                  required
                 />
               </div>
               <div class="form-input">
@@ -91,6 +103,7 @@
                   pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^a-zA-Z\d]).{8,}"
                   minlength="8"
                   maxlength="32"
+                  required
                 />
               </div>
             </div>
