@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign-up Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="image-container">
+      <div class="brand">
+        <div class="brand-logo-wrapper">
+          <img src="/assets/images/odin-lined.png" alt="odin logo" />
+        </div>
+        <p class="brand-title">ODIN</p>
+      </div>
+      <p class="image-credits">
+        Photo By
+        <a href="https://unsplash.com/@patrickbald">Patrick Bald</a> on
+        <a href="https://unsplash.com">Unsplash</a>
+      </p>
+    </div>
+    <div class="sign-up">
+      <div>
+        <div class="sign-up-desc">
+          <h2>
+            This is not a real online service! You know you need something like
+            this in your life to help you realize your deepest dreams. Sign up
+            <em>now</em> to get started.
+          </h2>
+          <h2>You <em>know</em> you want to.</h2>
+        </div>
+        <div class="sign-up-form-container">
+          <h2>Let's do this!</h2>
+          <form action="" id="sign-up-form">
+            <div class="input-row">
+              <div class="form-input">
+                <label for="first-name">FIRST NAME</label>
+                <input
+                  type="text"
+                  id="first-name"
+                  name="first-name"
+                  maxlength="35"
+                />
+              </div>
+              <div class="form-input">
+                <label for="last-name">LAST NAME</label>
+                <input
+                  type="text"
+                  id="last-name"
+                  name="last-name"
+                  maxlength="35"
+                />
+              </div>
+            </div>
+
+            <div class="input-row">
+              <div class="form-input">
+                <label for="email">EMAIL</label>
+                <input type="email" id="email" name="email" maxlength="100" />
+              </div>
+              <div class="form-input">
+                <label for="phone-number">PHONE NUMBER</label>
+                <input
+                  type="tel"
+                  id="phone-number"
+                  name="phone-number"
+                  maxlength="15"
+                />
+              </div>
+            </div>
+
+            <div class="input-row">
+              <div class="form-input">
+                <label for="password">PASSWORD</label>
+                <input
+                  type="password"
+                  id="password"
+                  name="pass"
+                  pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^a-zA-Z\d]).{8,}"
+                  minlength="8"
+                  maxlength="32"
+                />
+              </div>
+              <div class="form-input">
+                <label for="confirm-password">CONFIRM PASSWORD</label>
+                <input
+                  type="password"
+                  id="confirm-password"
+                  name="pass-confirm"
+                  pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^a-zA-Z\d]).{8,}"
+                  minlength="8"
+                  maxlength="32"
+                />
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="log-in">
+          <button class="btn-primary" form="sign-up-form">
+            Create Account
+          </button>
+          <p class="log-in-para">
+            Already have an account? <a href="" class="log-in-link">Log in</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
